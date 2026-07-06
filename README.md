@@ -1,4 +1,3 @@
-# Email_Sender
 # Email Sender 📧
 
 A simple Python script that sends an email using Gmail's SMTP server. The user enters the recipient's email address and the message content, and the script sends the email.
